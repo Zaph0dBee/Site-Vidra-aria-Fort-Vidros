@@ -151,7 +151,8 @@ def pagina(p, home, por_slug):
 {comum}
 <script>
 document.getElementById("ano").textContent=new Date().getFullYear();
-addEventListener("click",e=>{{if(!e.target.closest(".menu summary"))document.querySelector(".menu").open=false}});
+addEventListener("click",e=>document.querySelectorAll("header details").forEach(d=>{{if(!d.contains(e.target)||e.target.closest("a"))d.open=false}}));
+addEventListener("keydown",e=>{{if(e.key==="Escape")document.querySelectorAll("header details").forEach(d=>d.open=false)}});
 </script>
 </body>
 </html>
@@ -176,6 +177,17 @@ def main():
         for im in p["imagens"]:
             assert (RAIZ / im["arquivo"]).is_file() and im["arquivo"] in TAMANHOS, im["arquivo"]
     assert len({p["title"] for p in paginas}) == len(paginas), "title repetido"
+
+    # menu do topo (computador e celular), antes das páginas, que copiam o cabeçalho
+    def sub(titulo, tipo, resto):
+        return f'<details class="sub"><summary>{titulo}</summary><div>' + "".join(
+            f'<a href="{p["slug"]}/">{e(p["nome"])}</a>' for p in paginas if p["tipo"] == tipo) + resto + "</div></details>"
+    menu = (sub("Serviços", "servico", '<a href="#servicos">Ver todos os serviços</a>')
+            + '<a href="#diferenciais">Por que nós</a>'
+            + sub("Dúvidas", "guia", '<a href="#duvidas">Perguntas frequentes</a>')
+            + '<a href="#local">Onde estamos</a>')
+    home, n = re.subn(r"(<!-- menu:inicio[^>]*-->).*?(<!-- menu:fim -->)", lambda m: m[1] + menu + m[2], home, flags=re.S)
+    assert n == 2, "marcador menu não encontrado 2 vezes no index.html"
 
     for p in paginas:
         pasta = RAIZ / p["slug"]

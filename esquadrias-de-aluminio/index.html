@@ -71,7 +71,17 @@ header nav{display:none;gap:1.6rem}
 header nav a{text-decoration:none;font-weight:500;opacity:.85}
 header nav a:hover{opacity:1}
 header .btn{min-height:40px;padding:.4rem 1rem;font-size:.95rem}
-@media(min-width:800px){header nav{display:flex}}
+@media(min-width:800px){header nav{display:flex;align-items:center}}
+.sub{position:relative}
+.sub summary{cursor:pointer;font-weight:500;opacity:.85;list-style:none;padding-block:.6rem}
+.sub summary::-webkit-details-marker{display:none}
+.sub summary::after{content:"";display:inline-block;margin-left:.4rem;border:4px solid transparent;border-top-color:currentColor;border-bottom:0;vertical-align:middle}
+.sub summary:hover,.sub[open] summary{opacity:1}
+.sub div{position:absolute;left:-1rem;top:100%;display:grid;min-width:17rem;background:var(--garrafa);padding:.5rem 1rem .75rem;border-radius:0 0 10px 10px;box-shadow:0 12px 24px rgba(0,0,0,.35)}
+.sub div a{padding:.5rem 0}
+.serv-acoes{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;margin-top:.6rem}
+.serv-acoes .btn{margin-top:0}
+.serv .saiba{position:relative;z-index:2;font-weight:600;color:var(--garrafa);text-underline-offset:3px}
 @media(min-width:1000px){header .tel{display:block}}
 
 /* hero */
@@ -259,7 +269,9 @@ footer.rodape a:not(.logo){display:inline-block;padding:.55rem 0}
  .ligar,.menu summary{padding:.7rem .5rem;font-weight:600;text-decoration:none;white-space:nowrap;cursor:pointer;list-style:none}
  .menu summary::-webkit-details-marker{display:none}
  .menu nav{display:grid;gap:0;position:absolute;left:0;right:0;top:100%;background:var(--garrafa);padding:.5rem 1.25rem 1rem;box-shadow:0 12px 24px rgba(0,0,0,.35)}
- .menu nav a{padding:.75rem 0}
+ .menu nav a,.menu .sub summary{padding:.75rem 0}
+ .menu nav{max-height:calc(100vh - 150px);overflow:auto}  /* sobra para o cabeçalho e a barra fixa */
+ .menu .sub div{position:static;min-width:0;padding:0 0 .25rem 1rem;box-shadow:none}
 }
 @media(max-width:760px){
  .zap,header .dir>.btn{display:none}
@@ -277,6 +289,9 @@ footer.rodape a:not(.logo){display:inline-block;padding:.55rem 0}
  .serv h3 a{display:inline-block;padding-block:.3rem}
  .serv p{font-size:.95rem;line-height:1.35}
  .serv .btn{min-height:0;margin-top:.2rem;padding:0;background:none;color:var(--garrafa);text-decoration:underline}
+ .serv-acoes{margin-top:.2rem}
+ .serv-acoes a{padding-block:.3rem}
+ .serv-acoes .btn{margin-top:0;padding-block:.3rem}
  .opcoes{gap:.5rem}
  .opcao{padding:.6rem .8rem;min-height:48px}
  .opcao strong{font-size:1rem;line-height:1.25;hyphens:auto;overflow-wrap:anywhere}
@@ -314,12 +329,9 @@ footer.rodape a:not(.logo){display:inline-block;padding:.55rem 0}
   <div class="wrap">
     <a href="/" class="logo" aria-label="Fort Vidros"><img src="/assets/logo-branco.webp" alt="Fort Vidros" width="139" height="52"></a>
     <nav aria-label="Principal">
-      <a href="/#servicos">Serviços</a>
-      <a href="/#diferenciais">Por que nós</a>
-      <a href="/#duvidas">Dúvidas</a>
-      <a href="/#local">Onde estamos</a>
+      <!-- menu:inicio (gerado por gerar.py a partir do paginas.json) --><details class="sub"><summary>Serviços</summary><div><a href="/box-de-banheiro/">Box de banheiro</a><a href="/vidros-temperados/">Portas e janelas de vidro</a><a href="/esquadrias-de-aluminio/">Esquadrias de alumínio</a><a href="/portas-de-aluminio-para-pia-e-armario/">Portas para pia e armário</a><a href="/persianas/">Persianas</a><a href="/portas-sanfonadas-e-divisorias/">Sanfonadas e divisórias</a><a href="/coberturas-de-policarbonato/">Coberturas de policarbonato</a><a href="/corrimaos-e-guarda-corpos/">Corrimãos e guarda-corpos</a><a href="/portas-de-enrolar/">Portas de enrolar</a><a href="/#servicos">Ver todos os serviços</a></div></details><a href="/#diferenciais">Por que nós</a><details class="sub"><summary>Dúvidas</summary><div><a href="/como-medir-o-vao/">Como medir o vão</a><a href="/vidro-temperado-laminado-ou-comum/">Temperado, laminado ou comum</a><a href="/limpeza-de-vidro-e-aluminio/">Limpeza de vidro e alumínio</a><a href="/porta-para-pouco-espaco/">Porta para pouco espaço</a><a href="/#duvidas">Perguntas frequentes</a></div></details><a href="/#local">Onde estamos</a><!-- menu:fim -->
     </nav>
-    <div class="dir"><a class="ligar" href="tel:+551838622300">Ligar</a><details class="menu"><summary>Menu</summary><nav aria-label="Menu do celular"><a href="/#servicos">Serviços</a><a href="/#diferenciais">Por que nós</a><a href="/#duvidas">Dúvidas</a><a href="/#local">Onde estamos</a></nav></details><a class="tel" href="tel:+5518996270516"><small>Fale com a gente</small>(18) 99627-0516</a><a class="btn btn-primario" href="/?servico=Esquadrias%20de%20alum%C3%ADnio#agendar">Agendar</a></div>
+    <div class="dir"><a class="ligar" href="tel:+551838622300">Ligar</a><details class="menu"><summary>Menu</summary><nav aria-label="Menu do celular"><!-- menu:inicio (gerado por gerar.py a partir do paginas.json) --><details class="sub"><summary>Serviços</summary><div><a href="/box-de-banheiro/">Box de banheiro</a><a href="/vidros-temperados/">Portas e janelas de vidro</a><a href="/esquadrias-de-aluminio/">Esquadrias de alumínio</a><a href="/portas-de-aluminio-para-pia-e-armario/">Portas para pia e armário</a><a href="/persianas/">Persianas</a><a href="/portas-sanfonadas-e-divisorias/">Sanfonadas e divisórias</a><a href="/coberturas-de-policarbonato/">Coberturas de policarbonato</a><a href="/corrimaos-e-guarda-corpos/">Corrimãos e guarda-corpos</a><a href="/portas-de-enrolar/">Portas de enrolar</a><a href="/#servicos">Ver todos os serviços</a></div></details><a href="/#diferenciais">Por que nós</a><details class="sub"><summary>Dúvidas</summary><div><a href="/como-medir-o-vao/">Como medir o vão</a><a href="/vidro-temperado-laminado-ou-comum/">Temperado, laminado ou comum</a><a href="/limpeza-de-vidro-e-aluminio/">Limpeza de vidro e alumínio</a><a href="/porta-para-pouco-espaco/">Porta para pouco espaço</a><a href="/#duvidas">Perguntas frequentes</a></div></details><a href="/#local">Onde estamos</a><!-- menu:fim --></nav></details><a class="tel" href="tel:+5518996270516"><small>Fale com a gente</small>(18) 99627-0516</a><a class="btn btn-primario" href="/?servico=Esquadrias%20de%20alum%C3%ADnio#agendar">Agendar</a></div>
   </div>
 </header>
 <main id="conteudo" tabindex="-1">
@@ -364,7 +376,8 @@ footer.rodape a:not(.logo){display:inline-block;padding:.55rem 0}
 <div class="barra" id="barra"><a class="btn btn-claro" id="barra-zap" href="https://wa.me/5518996270516?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20%22Esquadrias%20de%20alum%C3%ADnio%22%20no%20site%20da%20Fort%20Vidros%20e%20quero%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener">WhatsApp</a><a class="btn btn-primario" href="/?servico=Esquadrias%20de%20alum%C3%ADnio#agendar">Agendar</a></div>
 <script>
 document.getElementById("ano").textContent=new Date().getFullYear();
-addEventListener("click",e=>{if(!e.target.closest(".menu summary"))document.querySelector(".menu").open=false});
+addEventListener("click",e=>document.querySelectorAll("header details").forEach(d=>{if(!d.contains(e.target)||e.target.closest("a"))d.open=false}));
+addEventListener("keydown",e=>{if(e.key==="Escape")document.querySelectorAll("header details").forEach(d=>d.open=false)});
 </script>
 </body>
 </html>

@@ -153,7 +153,7 @@ header .btn{min-height:40px;padding:.4rem 1rem;font-size:.95rem}
 .serv:has(.btn:focus-visible){outline:3px solid var(--trena);outline-offset:3px}
 .serv .btn:focus-visible{outline:none}
 @media(prefers-reduced-motion:reduce){.serv:hover{transform:none!important}}
-.serv img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--aqua-2)}
+.serv img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--aqua-2)}
 .serv .corpo{padding:1.25rem 1.5rem 1.5rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
 .selo-promo{align-self:flex-start;background:var(--trena);color:var(--grafite);font:700 .85rem var(--f-txt);padding:.2rem .6rem;border-radius:3px}
 .serv h3{font-size:1.35rem;font-weight:700}
@@ -276,7 +276,7 @@ footer .peq{font-size:.88rem;opacity:.75;margin-top:2rem}
 <section class="hero">
   <div class="wrap">
     <div>
-      <h1>Vidros e alumínio sob medida em Pacaembu.</h1>
+      <h1>Vidraçaria em Pacaembu, interior de SP: vidros e alumínio sob medida</h1>
       <p>Vidros temperados, esquadrias de alumínio, persianas, divisórias, coberturas e muito mais. Escolha o serviço, marque o horário e confirme pelo WhatsApp.</p>
       <div class="acoes">
         <a class="btn btn-primario" href="#agendar">Agendar agora</a>
@@ -309,7 +309,7 @@ footer .peq{font-size:.88rem;opacity:.75;margin-top:2rem}
     <div class="grade">
       <article class="serv"><img src="assets/foto-box.webp" alt="Box de vidro com ferragens pretas em banheiro revestido de pedra clara" width="282" height="260" loading="lazy"><div class="corpo"><h3>Vidros temperados</h3><p>Box, guarda-corpos, portas e janelas de vidro temperado sob medida.</p><a class="btn btn-escuro" href="#agendar" data-serv="0">Agendar este serviço</a></div></article>
       <article class="serv"><img src="assets/8.webp" alt="Portas altas de vidro com esquadria de alumínio abrindo para um jardim interno" width="526" height="368" loading="lazy"><div class="corpo"><h3>Esquadrias de alumínio</h3><p>Janelas, portas e fechamentos em alumínio com vidro.</p><a class="btn btn-escuro" href="#agendar" data-serv="1">Agendar este serviço</a></div></article>
-      <article class="serv"><img src="assets/20.webp" alt="Porta pivotante de alumínio branco com puxador longo" width="340" height="453" loading="lazy"><div class="corpo"><h3>Porta de alumínio Linha Suprema</h3><p>Porta de alumínio com puxador longo e acabamento refinado.</p><a class="btn btn-escuro" href="#agendar" data-serv="2">Agendar este serviço</a></div></article>
+      <article class="serv"><img src="assets/20.webp" alt="Porta pivotante de alumínio branco com puxador longo" width="340" height="220" loading="lazy"><div class="corpo"><h3>Porta de alumínio Linha Suprema</h3><p>Porta de alumínio com puxador longo e acabamento refinado.</p><a class="btn btn-escuro" href="#agendar" data-serv="2">Agendar este serviço</a></div></article>
       <article class="serv"><img src="assets/21.webp" alt="Portas de correr de alumínio branco embaixo de uma pia com bancada de granito" width="449" height="336" loading="lazy"><div class="corpo"><h3>Portas de alumínio para pias, tanques e closets</h3><p>Portas de correr em alumínio para armários e áreas de serviço.</p><a class="btn btn-escuro" href="#agendar" data-serv="3">Agendar este serviço</a></div></article>
       <article class="serv"><img src="assets/3.webp" alt="Armário de área gourmet fechado com portas de correr de alumínio branco, ao lado da churrasqueira" width="833" height="720" loading="lazy"><div class="corpo"><h3>Fechamento de vão de armário</h3><p>Portas de correr em alumínio branco para armários da área gourmet.</p><a class="btn btn-escuro" href="#agendar" data-serv="4">Agendar este serviço</a></div></article>
       <article class="serv"><img src="assets/9.webp" alt="Gabinete de pia com portas de vidro escuro sob bancada de granito preto" width="399" height="397" loading="lazy"><div class="corpo"><h3>Portas de vidro para gabinetes</h3><p>Acabamento refinado para gabinetes de pia.</p><a class="btn btn-escuro" href="#agendar" data-serv="5">Agendar este serviço</a></div></article>
@@ -555,7 +555,7 @@ function montarDias(){
     const d=new Date(hoje); d.setDate(hoje.getDate()+i);
     const tem=slotsDoDia(d).some(s=>s.livre);
     const b=document.createElement("button");
-    b.className="dia"; b.disabled=!tem; b.setAttribute("aria-pressed","false");
+    b.className="dia"; b.disabled=!tem; b.setAttribute("aria-pressed",+d===+estado.data);
     b.innerHTML=`<span>${DIAS_CURTO[d.getDay()]}</span><b>${d.getDate()}</b><span>${String(d.getMonth()+1).padStart(2,"0")}/${String(d.getFullYear()).slice(2)}</span>`;
     b.setAttribute("aria-label",`${DIAS[d.getDay()]}, ${d.toLocaleDateString("pt-BR")}${tem?"":" (sem horários)"}`);
     b.onclick=()=>{estado.data=d;estado.hora=null;

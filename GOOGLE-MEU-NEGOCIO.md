@@ -56,5 +56,5 @@ Descrição curta de até 300 caracteres. Preço: "sob orçamento" até o client
 - [ ] Link do site e do agendamento no perfil.
 - [ ] Atributos: "Orçamento grátis" (se for verdade), "Atende em domicílio" (se for verdade).
 - [ ] Postar uma foto de obra por semana.
-- [ ] Pedir avaliação a cada cliente satisfeito, com o link curto do Google.
+- [ ] Pedir avaliação a todos os clientes (não só aos satisfeitos) e sem brinde, com o link curto do Google.
 - [ ] Responder todas as avaliações.

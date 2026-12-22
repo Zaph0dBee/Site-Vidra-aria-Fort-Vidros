@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Ao publicar, criar sitemap.xml e acrescentar: Sitemap: https://dominio/sitemap.xml

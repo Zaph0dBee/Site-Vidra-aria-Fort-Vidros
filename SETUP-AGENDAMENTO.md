@@ -6,7 +6,7 @@
 - Os horários seguem o `CONFIG.horarios` (topo do script). Não aparecem dias fechados, nem horários com menos de 2 h de antecedência.
 - **Limite importante:** os horários já reservados ficam salvos só no navegador de quem agendou (`localStorage`). Dois clientes diferentes podem escolher o mesmo horário. Por isso a empresa confirma pelo WhatsApp. Para bloqueio real entre clientes, use uma das opções abaixo.
 
-Para editar: serviços, horários, número de WhatsApp e webhook ficam no objeto `CONFIG` no fim do `index.html`.
+Para editar: horários, número de WhatsApp e webhook ficam no objeto `CONFIG` no fim do `index.html`. Os serviços aparecem em dois lugares, na mesma ordem: os cards no HTML (seção "serviços") e os nomes em `CONFIG.servicos`. Os horários também estão escritos no HTML (lista e dados estruturados).
 
 ---
 

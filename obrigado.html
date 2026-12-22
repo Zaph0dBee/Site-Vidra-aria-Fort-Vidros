@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Falta enviar a mensagem | Fort Vidros</title>
+<style>
+body{margin:0;font:400 1.0625rem/1.6 system-ui,sans-serif;color:#14202B;background:#FBFDFC}
+header{background:#093D64;padding:1rem 1.25rem}header img{height:52px;display:block;margin:0 auto}
+main{max-width:40rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+h1{line-height:1.15;color:#093D64}h2{font-size:1.15rem;margin-top:2rem}a{color:#0D4F82}
+.btn{display:inline-block;margin:.5rem .5rem 0 0;padding:.8rem 1.4rem;border-radius:6px;background:#F2A900;color:#14202B;font-weight:600;text-decoration:none}
+</style>
+</head>
+<body>
+<header><a href="/"><img src="/assets/logo-branco.webp" alt="Fort Vidros, página inicial"></a></header>
+<main>
+<h1>Falta um passo: envie a mensagem no WhatsApp.</h1>
+<p>Seu horário só fica confirmado depois que a Fort Vidros responder.</p>
+<p><a class="btn" id="zap" href="https://wa.me/5518996270516" target="_blank" rel="noopener">Abrir o WhatsApp</a></p>
+<p><a href="/">Voltar ao site</a></p>
+</main>
+<script>const l=sessionStorage.getItem("fv_zap");if(l)document.getElementById("zap").href=l;</script>
+</body>
+</html>

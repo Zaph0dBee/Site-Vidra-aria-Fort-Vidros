@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Como limpar vidro e alumínio sem manchar ou riscar</title>
+<meta name="description" content="Box manchado, trilho duro e alumínio opaco: veja o que usar, o que evitar e quando a limpeza não resolve. Dicas da Fort Vidros, Pacaembu, SP.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Como limpar vidro e alumínio sem manchar ou riscar">
+<meta property="og:description" content="Box manchado, trilho duro e alumínio opaco: veja o que usar, o que evitar e quando a limpeza não resolve. Dicas da Fort Vidros, Pacaembu, SP.">
+<meta property="og:image" content="/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="preload" href="/assets/fontes/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fontes/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<style>
+/* fontes locais (licença OFL em assets/fontes) */
+@font-face{font-family:'Bricolage Grotesque';src:url(/assets/fontes/bricolage.woff2) format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:'Figtree';src:url(/assets/fontes/figtree.woff2) format('woff2');font-weight:300 900;font-display:swap}
+:root{
+  --garrafa:#093D64;      /* azul-marinho da logo */
+  --garrafa-2:#0D4F82;
+  --aqua:#D6E6F3;         /* vidro claro */
+  --aqua-2:#EEF4F9;
+  --grafite:#14202B;
+  --alu:#9FAAAD;          /* alumínio */
+  --trena:#F2A900;        /* amarelo de trena */
+  --branco:#FBFDFC;
+  --raio:6px;
+  --f-tit:'Bricolage Grotesque',system-ui,sans-serif;
+  --f-txt:'Figtree',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+a,button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media(min-width:1600px){html{font-size:112.5%}}
+@media(min-width:2200px){html{font-size:125%}}
+body{overflow-x:hidden;font:400 1.0625rem/1.6 var(--f-txt);color:var(--grafite);background:var(--branco);-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--trena);outline-offset:3px}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+@media(min-width:1600px){.wrap{width:min(1280px,100% - 4rem)}}
+h1,h2,h3{font-family:var(--f-tit);line-height:1.05;letter-spacing:-.02em}
+h2{font-size:clamp(1.9rem,5vw,3rem);font-weight:800;max-width:18ch}
+.lead{max-width:56ch}
+section{padding:clamp(3.5rem,9vw,6.5rem) 0}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.75rem 1.4rem;border:0;border-radius:var(--raio);font:600 1rem var(--f-txt);text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
+.btn:active{transform:translateY(1px)}
+.btn-primario{background:var(--trena);color:var(--grafite)}
+.btn-primario:hover{background:#FFBA1F}
+.btn-claro{background:transparent;color:var(--branco);box-shadow:inset 0 0 0 2px rgba(255,255,255,.5)}
+.btn-claro:hover{background:rgba(255,255,255,.1)}
+.btn-escuro{background:var(--garrafa);color:var(--branco)}
+.btn-escuro:hover{background:var(--garrafa-2)}
+
+/* topo */
+header.topo{position:sticky;top:0;z-index:20;background:rgba(9,61,100,.97);backdrop-filter:blur(8px);color:var(--branco)}
+header.topo .wrap{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:1rem}
+.logo{font:800 1.3rem var(--f-tit);text-decoration:none;letter-spacing:-.01em}
+.logo img{height:52px;width:auto;display:block}
+header .tel{display:none;text-decoration:none;font-weight:600;white-space:nowrap}
+header .tel small{display:block;font-weight:400;font-size:.75rem;opacity:.75;line-height:1}
+header .dir{display:flex;align-items:center;gap:1.25rem}
+header nav{display:none;gap:1.6rem}
+header nav a{text-decoration:none;font-weight:500;opacity:.85}
+header nav a:hover{opacity:1}
+header .btn{min-height:40px;padding:.4rem 1rem;font-size:.95rem}
+@media(min-width:800px){header nav{display:flex}}
+@media(min-width:1000px){header .tel{display:block}}
+
+/* hero */
+.hero{background:var(--garrafa);color:var(--branco);padding-block:clamp(2.5rem,6vw,4.5rem) 0;overflow:hidden}
+.hero .wrap{display:grid;gap:3rem;align-items:center}
+@media(min-width:760px){.hero .wrap{grid-template-columns:1.1fr .9fr;gap:2rem}}
+.hero h1{font-size:clamp(2.4rem,7vw,4.25rem);font-weight:800;max-width:14ch}
+.hero p{margin-top:1.25rem;color:var(--aqua);max-width:46ch}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.hero .btn{min-height:54px;padding-inline:1.7rem;font-size:1.05rem}
+.hero .faixa{grid-template-columns:1fr;margin-top:clamp(2.5rem,6vw,4rem);padding-block:1.5rem;border-top:1px solid rgba(255,255,255,.2);gap:1.25rem}
+@media(min-width:760px){.hero .faixa{grid-template-columns:repeat(3,1fr);gap:1.5rem}}
+.faixa a{text-decoration:none;display:block;padding-left:1rem;border-left:3px solid var(--trena);transition:transform .2s}
+.faixa a:hover{transform:translateX(4px)}
+.faixa b{display:block;font:700 1.05rem var(--f-tit)}
+.faixa span{font-size:.92rem;color:var(--aqua)}
+.hero .selos{padding:0;display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin-top:2rem;font-size:.95rem;color:var(--aqua)}
+.hero .selos li{list-style:none;padding-left:1.1rem;position:relative}
+.hero .selos li::before{content:"";position:absolute;left:0;top:.6em;width:.5rem;height:2px;background:var(--trena)}
+
+/* vidro com cotas (elemento memorável) */
+.cotas{position:relative;padding:2.2rem 0 0 2.6rem;width:100%;max-width:560px;justify-self:center}
+.vidro{aspect-ratio:5/4;border-radius:3px;position:relative;overflow:hidden;
+  background:
+    linear-gradient(115deg,transparent 35%,rgba(255,255,255,.28) 38%,transparent 44%,transparent 58%,rgba(255,255,255,.14) 60%,transparent 64%),
+    linear-gradient(160deg,rgba(220,238,234,.55),rgba(159,170,173,.25));
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.55),inset 0 0 0 9px rgba(9,61,100,.35),0 30px 60px -20px rgba(0,0,0,.5)}
+.vidro img{position:absolute;inset:9px;width:calc(100% - 18px);height:calc(100% - 18px);object-fit:cover;object-position:50% 40%}
+.cota-h,.cota-v{position:absolute;color:var(--trena);font:600 .8rem var(--f-txt)}
+.cota-h{top:0;left:2.6rem;right:0;height:1.6rem;border-left:2px solid var(--trena);border-right:2px solid var(--trena);display:flex;align-items:center;justify-content:center}
+.cota-h::before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:var(--trena);z-index:0}
+.cota-v{left:0;top:2.2rem;bottom:0;width:1.6rem;border-top:2px solid var(--trena);border-bottom:2px solid var(--trena);display:flex;align-items:center;justify-content:center}
+.cota-v::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--trena)}
+.cota-h b,.cota-v b{position:relative;background:var(--garrafa);padding:0 .4rem;font-weight:600}
+.cota-v b{writing-mode:vertical-rl;transform:rotate(180deg);padding:.4rem 0}
+@media(prefers-reduced-motion:no-preference){
+  .cota-h::before{transform-origin:left;animation:medir 1.4s .3s cubic-bezier(.2,.7,.2,1) both}
+  .cota-v::before{transform-origin:top;animation:medirv 1.4s .6s cubic-bezier(.2,.7,.2,1) both}
+  @keyframes medir{from{transform:scaleX(0)}}
+  @keyframes medirv{from{transform:scaleY(0)}}
+}
+
+/* serviços */
+.servicos{background:var(--aqua-2)}
+.grade{display:grid;gap:1.5rem;margin-top:2.5rem;padding:.5rem 0 1rem}
+@media(min-width:640px){.grade{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.grade{grid-template-columns:repeat(3,1fr);gap:1.75rem}}
+.serv{position:relative;background:var(--branco);display:flex;flex-direction:column;border-radius:16px;overflow:hidden;
+  box-shadow:0 2px 6px rgba(9,61,100,.08),0 10px 24px -12px rgba(9,61,100,.25);
+  transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+@media(hover:hover){.serv:hover{transform:scale(1.05);z-index:2;box-shadow:0 4px 10px rgba(9,61,100,.12),0 28px 50px -16px rgba(9,61,100,.45)}.serv:hover .btn{background:var(--trena);color:var(--grafite)}}
+.serv:focus-within{z-index:2;box-shadow:0 4px 10px rgba(9,61,100,.12),0 28px 50px -16px rgba(9,61,100,.45)}
+.serv:active{transform:scale(1.02)}
+.serv .btn::after{content:"";position:absolute;inset:0;z-index:1}  /* o card inteiro vira botão */
+.serv:has(.btn:focus-visible){outline:3px solid var(--garrafa);outline-offset:3px}
+.serv .btn:focus-visible{outline:none}
+@media(prefers-reduced-motion:reduce){.serv:hover{transform:none!important}}
+.serv img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:var(--aqua-2)}
+.serv .corpo{padding:1.25rem 1.5rem 1.5rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.serv h3{font-size:1.35rem;font-weight:700}
+.serv p{color:#465356;flex:1}
+.serv .meta{font-size:.9rem;font-weight:600;color:var(--garrafa)}
+.serv .btn{margin-top:.6rem;align-self:flex-start;min-height:42px;padding:.5rem 1.1rem}
+
+/* diferenciais */
+.dif{background:var(--grafite);color:var(--branco)}
+.dif h2{color:var(--branco)}
+.dif ul{list-style:none;padding:0;display:grid;gap:2rem;margin-top:2.5rem}
+@media(min-width:760px){.dif ul{grid-template-columns:repeat(2,1fr);gap:2.5rem 4rem}}
+.dif li{border-top:2px solid var(--trena);padding-top:1rem}
+.dif h3{font-size:1.3rem;margin-bottom:.4rem}
+.dif p{color:#B9C9D6}
+
+/* depoimentos */
+.depo-lista{display:grid;gap:1.5rem;margin-top:2.5rem}
+@media(min-width:800px){.depo-lista{grid-template-columns:repeat(3,1fr)}}
+blockquote{padding:1.5rem;border-left:4px solid var(--garrafa);background:var(--aqua-2)}
+blockquote p{font-size:1.05rem}
+blockquote footer{margin-top:1rem;font-size:.92rem;font-weight:600;color:var(--garrafa)}
+.aviso-ph{margin-top:1.5rem;font-size:.9rem;color:#6a7679}
+
+/* perguntas frequentes */
+.faq details{border-bottom:1px solid #CFDCE6;max-width:52rem}
+.faq details:first-of-type{margin-top:2rem}
+.faq summary{cursor:pointer;padding:1.1rem 0;font:700 1.15rem var(--f-tit)}
+.faq details p{padding-bottom:1.1rem;max-width:60ch}
+section[id]{scroll-margin-top:76px}
+.painel{scroll-margin-top:92px}
+.aviso-priv{margin-top:1rem;font-size:.9rem;color:#5a686b}
+.btn:disabled{opacity:.6;cursor:wait}
+
+/* agendamento */
+.agenda{background:var(--aqua)}
+.agenda .cabeca{display:grid;gap:1rem;margin-bottom:2rem}
+.painel{background:var(--branco);border-radius:var(--raio);box-shadow:0 20px 50px -25px rgba(9,61,100,.45);overflow:hidden}
+.passos{display:flex;border-bottom:1px solid #CFDCE6;font-size:.9rem;font-weight:600}
+.passos li{list-style:none;flex:1;text-align:center;padding:.9rem .25rem;color:#5a686b;border-bottom:3px solid transparent}
+.passos li.ativo{color:var(--garrafa);border-bottom-color:var(--trena)}
+.passos li.ok{color:var(--garrafa)}
+.etapa{display:none;padding:clamp(1.25rem,4vw,2.25rem)}
+.etapa.ativa{display:block}
+.etapa h3{font-size:1.4rem;margin-bottom:1.25rem}
+.opcoes{display:grid;gap:.75rem}
+@media(min-width:640px){.opcoes{grid-template-columns:repeat(2,1fr)}}
+.opcao{text-align:left;padding:1rem 1.1rem;border:2px solid #CFDCE6;border-radius:var(--raio);background:var(--branco);cursor:pointer;font:inherit;color:inherit}
+.opcao:hover{border-color:var(--alu)}
+.opcao[aria-pressed=true]{border-color:var(--garrafa);background:var(--aqua-2)}
+.opcao strong{display:block;font-family:var(--f-tit);font-size:1.1rem}
+.opcao small{color:#5a686b}
+.dias{display:flex;gap:.6rem;overflow-x:auto;padding-bottom:.6rem;scroll-snap-type:x proximity}
+.dia{flex:0 0 76px;scroll-snap-align:start;padding:.7rem .3rem;text-align:center;border:2px solid #CFDCE6;border-radius:var(--raio);background:var(--branco);cursor:pointer;font:inherit;color:inherit;line-height:1.25}
+.dia span{display:block;font-size:.8rem;color:#5a686b}
+.dia b{font:800 1.4rem var(--f-tit)}
+.dia[aria-pressed=true]{border-color:var(--garrafa);background:var(--garrafa);color:var(--branco)}
+.dia[aria-pressed=true] span{color:var(--aqua)}
+.dia:disabled{opacity:.4;cursor:not-allowed}
+.horas{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:.6rem;margin-top:1.25rem}
+.hora{padding:.7rem;border:2px solid #CFDCE6;border-radius:var(--raio);background:var(--branco);cursor:pointer;font:600 1rem var(--f-txt)}
+.hora[aria-pressed=true]{border-color:var(--garrafa);background:var(--garrafa);color:var(--branco)}
+.hora:disabled{text-decoration:line-through;opacity:.4;cursor:not-allowed}
+.campo{display:grid;gap:.35rem;margin-bottom:1rem}
+.campo label{font-weight:600;font-size:.95rem}
+.campo{min-width:0}
+.campo input{width:100%;min-width:0;min-height:48px;padding:.6rem .8rem;border:2px solid #B9C9D6;border-radius:var(--raio);font:inherit}
+.campo input:focus{border-color:var(--garrafa);outline:none;box-shadow:0 0 0 3px rgba(242,169,0,.5)}
+.erro{color:#B3261E;font-size:.9rem;min-height:1.3em}
+.resumo{background:var(--aqua-2);border-left:4px solid var(--trena);padding:1.25rem;display:grid;gap:.5rem;margin-bottom:1.25rem}
+.resumo div{display:flex;justify-content:space-between;gap:1rem}
+.resumo dt{color:#5a686b}
+.resumo dd{font-weight:600;text-align:right}
+.nav-etapa{display:flex;justify-content:space-between;gap:.75rem;margin-top:1.5rem;flex-wrap:wrap}
+.btn-voltar{background:none;color:var(--garrafa);box-shadow:inset 0 0 0 2px #B9C9D6}
+.agenda{padding-bottom:clamp(6rem,10vw,7rem)}
+@media(max-width:560px){.passos{font-size:.78rem}.passos li{padding-inline:.1rem}}
+.msg-sucesso{padding:1rem;background:#E3F3E6;border-radius:var(--raio);margin-bottom:1rem;font-weight:500}
+
+/* local */
+.local .wrap{display:grid;gap:2.5rem}
+@media(min-width:900px){.local .wrap{grid-template-columns:.8fr 1.2fr}}
+.horarios{list-style:none;padding:0;margin-top:1rem;max-width:22rem}
+.horarios li{display:flex;justify-content:space-between;padding:.55rem 0;border-bottom:1px solid #CFDCE6}
+.mapa{min-height:340px;background:var(--aqua-2);display:grid;place-items:center}
+.mapa iframe{width:100%;height:100%;min-height:340px;border:0}
+
+/* rodapé */
+footer.rodape{background:var(--garrafa);color:var(--aqua);padding:3rem 0 6rem}
+footer .wrap{display:grid;gap:2rem}
+@media(min-width:800px){footer .wrap{grid-template-columns:1.2fr 1fr 1fr}}
+footer h3{font-size:1rem;color:var(--branco);margin-bottom:.6rem}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+footer .peq{font-size:.88rem;opacity:.75;margin-top:2rem}
+
+/* whatsapp flutuante */
+.zap{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:30;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.zap svg{width:32px;height:32px;fill:#fff}
+
+/* links para as páginas de dúvidas */
+.serv .btn:active{transform:none}  /* senão o clique no card inteiro se perde */
+.serv h3 a,.serv p a{position:relative;z-index:2;text-decoration-thickness:1px;text-underline-offset:3px}
+.guias-lista{list-style:none;padding:0;display:grid;gap:0 2.5rem;margin-top:.25rem}
+@media(min-width:700px){.guias-lista{grid-template-columns:repeat(2,1fr)}}
+.guias-lista a{display:block;padding:.9rem 0;border-bottom:1px solid #CFDCE6;text-decoration:none;font:700 1.1rem var(--f-tit)}
+.guias-lista a:hover b{text-decoration:underline}
+.guias-lista span{display:block;font:400 .95rem/1.45 var(--f-txt);color:#465356;margin-top:.15rem}
+.guias h3{font:600 .85rem var(--f-txt);letter-spacing:.06em;text-transform:uppercase;color:#465356;margin-top:2rem}
+
+/* celular: menu, barra fixa, lista compacta, contraste e foco */
+.barra,.menu,.ligar{display:none}
+.pular{position:absolute;left:1rem;top:-5rem;z-index:40}
+.pular:focus{top:.5rem}
+main:focus,.etapa h3:focus{outline:none}
+main :focus-visible{outline-color:var(--garrafa)}
+.hero :focus-visible,.dif :focus-visible,.pg-topo :focus-visible{outline-color:var(--trena)}
+.hora{color:inherit}
+.opcao,.dia,.hora,.campo input{border-color:#6F8496}
+.zap svg{fill:var(--grafite)}
+.zap{transition:opacity .2s,visibility .2s}
+.zap.oculto{opacity:0;visibility:hidden}
+header .btn{min-height:44px}
+footer.rodape a:not(.logo){display:inline-block;padding:.55rem 0}
+@media(max-width:799px){
+ .menu,.ligar{display:block}
+ header .dir{gap:.25rem}
+ .ligar,.menu summary{padding:.7rem .5rem;font-weight:600;text-decoration:none;white-space:nowrap;cursor:pointer;list-style:none}
+ .menu summary::-webkit-details-marker{display:none}
+ .menu nav{display:grid;gap:0;position:absolute;left:0;right:0;top:100%;background:var(--garrafa);padding:.5rem 1.25rem 1rem;box-shadow:0 12px 24px rgba(0,0,0,.35)}
+ .menu nav a{padding:.75rem 0}
+}
+@media(max-width:760px){
+ .zap,header .dir>.btn{display:none}
+ .barra{position:fixed;inset:auto 0 0;z-index:30;display:grid;grid-template-columns:1fr 1fr;gap:.6rem;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:var(--garrafa);transition:transform .2s,visibility .2s}
+ .barra.oculto{transform:translateY(100%);visibility:hidden}
+ .barra .btn{padding-inline:.5rem}
+ html{scroll-padding-bottom:80px}
+}
+@media(max-width:639px){
+ .grade{gap:.75rem;margin-top:1.5rem}
+ .serv{display:grid;grid-template-columns:96px minmax(0,1fr);border-radius:10px}
+ .serv img{height:100%;aspect-ratio:auto}
+ .serv .corpo{padding:.75rem .9rem;gap:.2rem}
+ .serv h3{font-size:1.1rem}
+ .serv h3 a{display:inline-block;padding-block:.3rem}
+ .serv p{font-size:.95rem;line-height:1.35}
+ .serv .btn{min-height:0;margin-top:.2rem;padding:0;background:none;color:var(--garrafa);text-decoration:underline}
+ .opcoes{gap:.5rem}
+ .opcao{padding:.6rem .8rem;min-height:48px}
+ .opcao strong{font-size:1rem;line-height:1.25;hyphens:auto;overflow-wrap:anywhere}
+}
+@media(max-width:380px){.hero{padding-top:1.5rem}.hero h1{font-size:2rem}.hero p{margin-top:1rem}.hero .acoes{margin-top:1.25rem}}
+@media(min-width:360px) and (max-width:639px){.opcoes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-height:480px){header.topo{position:static}.painel,section[id]{scroll-margin-top:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+.pg-topo{background:var(--garrafa);color:var(--branco);padding:clamp(1.5rem,4vw,2.5rem) 0 clamp(2rem,5vw,3rem)}
+.pg-topo h1{font-size:clamp(1.9rem,5.5vw,3.2rem);font-weight:800;max-width:22ch}
+.pg-topo .lead{margin-top:1rem;color:var(--aqua);max-width:60ch}
+.pg-topo .acoes,.pg-cta .acoes{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.trilha ol{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem;font-size:.9rem;color:var(--aqua);margin-bottom:1.25rem}
+.trilha li+li::before{content:"/";margin-right:.4rem;opacity:.6}
+.pg-corpo{padding-block:clamp(2rem,5vw,3rem) clamp(3rem,7vw,5rem)}
+.pg-corpo>*{max-width:46rem}
+.pagina section{padding:0;margin-top:2.5rem}
+.pagina h2{font-size:clamp(1.45rem,3.6vw,1.9rem);max-width:none;line-height:1.15}
+.pagina section>p,.pagina section>ul{margin-top:.9rem}
+.pagina section li{margin-top:.4rem}
+.pg-fotos{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.75rem}
+.pg-fotos img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px;background:var(--aqua-2)}
+.pg-cta{margin-top:3rem;padding:1.5rem;background:var(--aqua-2);border-left:4px solid var(--trena);border-radius:var(--raio)}
+.pg-cta p{margin-top:.75rem}
+.pg-cta small{display:block;margin-top:1rem;color:#465356}
+.pg-rel ul{list-style:none;padding:0;margin-top:.75rem}
+.pg-rel a{display:block;padding:.7rem 0;border-bottom:1px solid #CFDCE6;font-weight:600}
+</style>
+</head>
+<body>
+<!-- Gerado por gerar.py a partir de paginas.json. Não edite à mão. -->
+<a class="btn btn-primario pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="wrap">
+    <a href="/" class="logo" aria-label="Fort Vidros"><img src="/assets/logo-branco.webp" alt="Fort Vidros" width="139" height="52"></a>
+    <nav aria-label="Principal">
+      <a href="/#servicos">Serviços</a>
+      <a href="/#diferenciais">Por que nós</a>
+      <a href="/#duvidas">Dúvidas</a>
+      <a href="/#local">Onde estamos</a>
+    </nav>
+    <div class="dir"><a class="ligar" href="tel:+551838622300">Ligar</a><details class="menu"><summary>Menu</summary><nav aria-label="Menu do celular"><a href="/#servicos">Serviços</a><a href="/#diferenciais">Por que nós</a><a href="/#duvidas">Dúvidas</a><a href="/#local">Onde estamos</a></nav></details><a class="tel" href="tel:+5518996270516"><small>Fale com a gente</small>(18) 99627-0516</a><a class="btn btn-primario" href="/?servico=Outro%20/%20n%C3%A3o%20sei#agendar">Agendar</a></div>
+  </div>
+</header>
+<main id="conteudo" tabindex="-1">
+<article class="pagina">
+<div class="pg-topo"><div class="wrap">
+<nav class="trilha" aria-label="Trilha de navegação"><ol><li><a href="/">Início</a></li><li aria-current="page">Limpeza de vidro e alumínio</li></ol></nav>
+<h1>Como limpar vidro e alumínio sem manchar nem riscar</h1>
+<p class="lead">Muito vidro riscado e alumínio manchado vem da limpeza, e não do uso. Água, sabão neutro e pano macio resolvem quase tudo. Veja abaixo, com a Fort Vidros, de Pacaembu, interior de SP, o que fazer em cada caso.</p>
+<div class="acoes"><a class="btn btn-primario" href="https://wa.me/5518996270516?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20%22Limpeza%20de%20vidro%20e%20alum%C3%ADnio%22%20no%20site%20da%20Fort%20Vidros%20e%20quero%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener">Tirar dúvida no WhatsApp</a><a class="btn btn-claro" href="/?servico=Outro%20/%20n%C3%A3o%20sei#agendar">Agendar atendimento</a></div>
+</div></div>
+<div class="wrap pg-corpo">
+
+<section><h2>Como tirar e evitar manchas no box</h2><p>As marcas esbranquiçadas aparecem quando as gotas secam no vidro. O melhor remédio é não deixar secar:</p><ul><li>Depois do banho, puxe a água com um rodinho.</li><li>Na limpeza, passe pano ou esponja macia com água e sabão neutro.</li><li>Enxágue bem, porque resto de sabão também mancha.</li><li>Seque com pano macio.</li><li>Deixe a porta do banheiro aberta para a umidade sair.</li></ul></section><section><h2>Que produtos estragam o vidro e o alumínio?</h2><p>A Abravidro desaconselha receitas caseiras e misturas de produtos. A fabricante de vidros Cebrace também pede para evitar cloro, ácidos e abrasivos. Deixe fora da lista:</p><ul><li>Palha de aço e o lado verde da esponja.</li><li>Água sanitária e limpadores ácidos.</li><li>Espátula ou lâmina para raspar tinta e cola.</li><li>Mistura de produtos diferentes, que ainda pode soltar gases perigosos.</li></ul></section><section><h2>Por que o vidro da janela fica riscado de sabão?</h2><p>Quase sempre é sol. Com o vidro quente, o produto seca antes de ser retirado. Limpe com o vidro frio, fora do sol forte. Tire primeiro o pó, para não arrastar areia, e termine com um pano de microfibra bem torcido.</p></section><section><h2>A porta ou janela está dura: limpar resolve?</h2><p>Muitas vezes, sim. Areia e pelos no trilho travam as roldanas. Aspire ou escove o trilho seco, depois passe um pano úmido com detergente neutro. Confira se os furos de saída de água estão livres.</p><p>Se continuar pesada, não force nem encha o trilho de óleo de cozinha, que segura sujeira. Pode haver roldana gasta ou folha fora de nível.</p></section><section><h2>Quando a limpeza não basta</h2><p>Chame um profissional se encontrar:</p><ul><li>Lasca ou trinca no vidro.</li><li>Peça de fixação frouxa ou com corrosão.</li><li>Porta de box que anda sozinha ou raspa.</li><li>Água entrando pela janela mesmo com o trilho limpo.</li></ul></section>
+<section class="faq"><h2>Perguntas frequentes</h2><details><summary>Posso usar álcool no vidro?</summary><p>Não é o mais indicado. Prefira água com sabão neutro e pano macio.</p></details><details><summary>Vinagre tira mancha de box?</summary><p>O vinagre é ácido, e a orientação do setor é evitar ácidos e receitas caseiras. Se a mancha não sai com sabão neutro, peça orientação antes de testar produtos.</p></details><details><summary>Como limpar cobertura de policarbonato?</summary><p>Com água, sabão neutro e pano macio, sem esfregar com força. O material risca mais fácil que o vidro. Não suba na cobertura.</p></details><details><summary>De quanto em quanto tempo revisar o box?</summary><p>A cada 12 meses, segundo a Abravidro, ou assim que surgir algum sinal de problema.</p></details></section>
+<aside class="pg-cta"><h2>Fale com a Fort Vidros</h2><p>A mancha não sai ou a porta continua dura? Mande uma foto ou um vídeo pelo WhatsApp e peça orientação.</p>
+<div class="acoes"><a class="btn btn-primario" href="https://wa.me/5518996270516?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20%22Limpeza%20de%20vidro%20e%20alum%C3%ADnio%22%20no%20site%20da%20Fort%20Vidros%20e%20quero%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener">Chamar no WhatsApp</a><a class="btn btn-escuro" href="/?servico=Outro%20/%20n%C3%A3o%20sei#agendar">Agendar atendimento</a></div>
+<small>Av. Vereador José Gomes Duda, 822, Pacaembu-SP · <a href="tel:+551838622300">(18) 3862-2300</a> · Segunda a sexta, 8h às 12h e 13h30 às 18h. Sábado, 8h às 12h.</small></aside>
+<nav class="pg-rel" aria-label="Veja também"><section><h2>Veja também</h2><ul><li><a href="/box-de-banheiro/">Box de banheiro</a></li><li><a href="/esquadrias-de-aluminio/">Esquadrias de alumínio</a></li><li><a href="/#servicos">Todos os serviços</a></li></ul></section></nav>
+</div>
+</article>
+</main>
+<footer class="rodape">
+  <div class="wrap">
+    <div>
+      <a href="/" class="logo" aria-label="Fort Vidros"><img src="/assets/logo-branco.webp" alt="Fort Vidros" width="139" height="52"></a>
+      <p style="margin-top:.8rem;max-width:32ch">Vidraçaria em Pacaembu-SP. Vidros, alumínio e acabamentos sob medida para casa e comércio.</p>
+    </div>
+    <div>
+      <h3>Contato</h3>
+      <p><a id="rod-zap" href="https://wa.me/5518996270516" target="_blank" rel="noopener">WhatsApp (18) 99627-0516</a><br><a href="tel:+551838622300">Telefone (18) 3862-2300</a><br><a href="https://www.instagram.com/fortvidrospacaembu" target="_blank" rel="noopener">Instagram @fortvidrospacaembu</a><br><a id="rod-face" href="https://www.facebook.com/profile.php?id=61584221640032" target="_blank" rel="noopener">Facebook</a></p>
+    </div>
+    <div>
+      <h3>Atalhos</h3>
+      <p><a href="/#servicos">Serviços</a><br><a href="/?servico=Outro%20/%20n%C3%A3o%20sei#agendar">Agendar atendimento</a><br><a href="/#local">Como chegar</a><br><a href="/privacidade.html">Política de privacidade</a></p>
+    </div>
+  </div>
+  <div class="wrap"><p class="peq">© <span id="ano"></span> Fort Vidros. Av. Vereador José Gomes Duda, 822, Pacaembu-SP.</p></div>
+</footer>
+<a class="zap" id="zap-flutuante" href="https://wa.me/5518996270516?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20%22Limpeza%20de%20vidro%20e%20alum%C3%ADnio%22%20no%20site%20da%20Fort%20Vidros%20e%20quero%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-1.9c1.8 1 3.800 1.500 5.600 1.500 7 0 12.600-5.600 12.600-12.500S23 3 16 3zm6.500 17.600c-.3.8-1.600 1.500-2.200 1.600-.6.100-1.300.1-2.100-.1-.5-.2-1.200-.4-2-.8-3.500-1.500-5.800-5-6-5.300-.2-.2-1.400-1.900-1.400-3.600s.9-2.500 1.200-2.900c.3-.3.700-.4.900-.4h.7c.2 0 .5-.1.800.6l1 2.500c.1.200.1.400 0 .6-.1.200-.2.400-.4.600l-.5.600c-.2.200-.3.400-.1.700.2.300.9 1.500 2 2.400 1.400 1.200 2.500 1.600 2.900 1.800.3.200.5.100.700-.1.200-.2.800-.9 1-1.300.2-.3.400-.3.700-.2l2.300 1.100c.3.100.5.200.600.300.1.200.1.800-.2 1.600z"/></svg>
+</a>
+<div class="barra" id="barra"><a class="btn btn-claro" id="barra-zap" href="https://wa.me/5518996270516?text=Ol%C3%A1%21%20Vi%20a%20p%C3%A1gina%20%22Limpeza%20de%20vidro%20e%20alum%C3%ADnio%22%20no%20site%20da%20Fort%20Vidros%20e%20quero%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener">WhatsApp</a><a class="btn btn-primario" href="/?servico=Outro%20/%20n%C3%A3o%20sei#agendar">Agendar</a></div>
+<script>
+document.getElementById("ano").textContent=new Date().getFullYear();
+addEventListener("click",e=>{if(!e.target.closest(".menu summary"))document.querySelector(".menu").open=false});
+</script>
+</body>
+</html>

@@ -59,3 +59,14 @@ Marque **Faz** ou **Não faz** em cada um. O site hoje mostra todos:
 38. O perfil da empresa **já existe no Google Maps**? Qual o e-mail da conta Google dona dele?
 39. Quem recebe o código de **verificação** do Google (vídeo, ligação ou carta)?
 40. Precisam de **política de privacidade** no site (por causa da coleta de nome e telefone)?
+
+## 6. Páginas de dúvidas (novas)
+O site ganhou páginas que respondem dúvidas comuns e levam o cliente ao WhatsApp. Precisamos conferir se o que está escrito vale para a loja:
+
+41. A empresa faz **box de banheiro** e **guarda-corpo de vidro**? O guarda-corpo é feito com vidro **laminado**? (Pela norma, temperado sozinho não serve em guarda-corpo.)
+42. Quais destas opções a loja oferece: vidro colorido ou fosco, policarbonato alveolar e compacto, porta de enrolar com motor e com lâmina vazada, barra de apoio para banheiro?
+43. A loja **avalia ou conserta** peças já instaladas (box que vaza, porta de enrolar pesada, janela dura)? Algumas páginas convidam o cliente a mandar foto para isso.
+44. Quem faz a **medição final** antes de fabricar: a loja vai até o local?
+45. As **fotos** do site são de obras da loja? Podemos trocar as que têm texto por cima por fotos limpas?
+46. Alguém da loja pode **ler as páginas novas** e apontar o que estiver diferente da prática de vocês?
+47. Por quanto tempo a loja guarda as conversas de orçamento? (Vai na política de privacidade.)

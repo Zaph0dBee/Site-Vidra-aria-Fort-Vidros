@@ -14,13 +14,13 @@ h1{line-height:1.15;color:#093D64}h2{font-size:1.15rem;margin-top:2rem}a{color:#
 </style>
 </head>
 <body>
-<header><a href="/"><img src="/assets/logo-branco.webp" alt="Fort Vidros, página inicial"></a></header>
+<header><a href="/"><img src="/assets/logo-branco.webp" alt="Fort Vidros, página inicial" width="139" height="52"></a></header>
 <main>
 <h1>Falta um passo: envie a mensagem no WhatsApp.</h1>
 <p>Seu horário só fica confirmado depois que a Fort Vidros responder.</p>
 <p><a class="btn" id="zap" href="https://wa.me/5518996270516" target="_blank" rel="noopener">Abrir o WhatsApp</a></p>
 <p><a href="/">Voltar ao site</a></p>
 </main>
-<script>const l=sessionStorage.getItem("fv_zap");if(l)document.getElementById("zap").href=l;</script>
+<script>try{const l=sessionStorage.getItem("fv_zap");if(l)document.getElementById("zap").href=l;}catch(e){}</script>
 </body>
 </html>

@@ -4,9 +4,11 @@
 - O cliente escolhe serviço, dia, horário e informa nome e WhatsApp.
 - Ao confirmar, abre o WhatsApp da empresa com o resumo pronto.
 - Os horários seguem o `CONFIG.horarios` (topo do script). Não aparecem dias fechados, nem horários com menos de 2 h de antecedência.
-- **Limite importante:** os horários já reservados ficam salvos só no navegador de quem agendou (`localStorage`). Dois clientes diferentes podem escolher o mesmo horário. Por isso a empresa confirma pelo WhatsApp. Para bloqueio real entre clientes, use uma das opções abaixo.
+- **Limite importante:** o site não sabe quais horários já foram pedidos por outros clientes. Dois clientes podem escolher o mesmo horário. Por isso a empresa confirma pelo WhatsApp. Para bloqueio real entre clientes, use uma das opções abaixo.
 
 Para editar: horários, número de WhatsApp e webhook ficam no objeto `CONFIG` no fim do `index.html`. Os serviços aparecem em dois lugares, na mesma ordem: os cards no HTML (seção "serviços") e os nomes em `CONFIG.servicos`. Os horários também estão escritos no HTML (lista e dados estruturados).
+
+As páginas de serviço e de guia (pastas como `box-de-banheiro/`) são geradas: edite o `paginas.json` e rode `python gerar.py`. Rode também depois de mudar o visual do `index.html`. Ao definir o domínio, preencha `DOMINIO` no `gerar.py` para criar o sitemap. Se usar webhook, libere o domínio dele em `connect-src` no `nginx.conf`.
 
 ---
 
